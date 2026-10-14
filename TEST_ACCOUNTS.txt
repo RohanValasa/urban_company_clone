@@ -11,6 +11,12 @@ Test professionals are already verified and online. They skip the ID upload;
 a real professional who signs up has to fill in every detail and upload an ID
 that the AI checks before they can get jobs.
 
+Shortcut on your PC: the app shows each test professional's login on their
+card (Top professionals near you, and "your provider" on a booking), and each
+test customer's login on the professional's job, so you can switch sides
+quickly. Only these test accounts show it, and never on a production server
+(SHOW_TEST_LOGINS=false turns it off).
+
 How jobs are matched: a booking goes first to the professional the customer
 picked (if any), then to the best rated nearby professional who offers the
 service, is online and whose travel distance covers the address.

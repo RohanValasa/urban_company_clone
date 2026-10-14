@@ -15,7 +15,7 @@ import OfferSheet from "../components/checkout/OfferSheet";
 import BillSheet, { BillRows } from "../components/checkout/BillSheet";
 import UpiQr from "../components/checkout/UpiQr";
 import { clearDraft, readDraft } from "../lib/aiDraft";
-import { choosePro, clearPreferred, preferredAmong } from "../lib/preferredPro";
+import { choosePro, clearPreferred, preferredAmong, prefKey } from "../lib/preferredPro";
 
 const TIPS = [50, 75, 100];
 const PAYMENTS = [
@@ -123,7 +123,7 @@ export default function Checkout() {
     [items]
   );
   const preferred = useMemo(
-    () => preferredAmong([...new Set(cartLines.map((l) => l.sub).filter(Boolean))]),
+    () => preferredAmong([...new Set(cartLines.map((l) => prefKey(l)).filter(Boolean))]),
     // prefTick: re-read when the choice changes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [cartLines, prefTick]

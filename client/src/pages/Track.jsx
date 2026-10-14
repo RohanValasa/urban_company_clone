@@ -7,6 +7,7 @@ import { api } from "../lib/api";
 import { addressLine, rupees } from "../lib/format";
 import { distanceKm, etaMinutes } from "../lib/geo";
 import { formatSlot } from "../lib/slots";
+import TestLogin from "../components/TestLogin";
 
 const STEPS = [
   { status: "searching", label: "Booked" },
@@ -230,10 +231,11 @@ export default function Track() {
           )}
 
           {b.status === "searching" && b.dispatch?.offeredTo && (
-            <p className="dev-hint">
+            <div className="dev-hint">
               Testing: the request is with <strong>{b.dispatch.offeredTo.name}</strong> ({b.dispatch.offeredTo.email}). Sign in as them in
-              another browser to accept or reject.
-            </p>
+              another browser (or an incognito window) to accept or reject.
+              <TestLogin login={b.dispatch.offeredTo.testLogin} />
+            </div>
           )}
 
           {b.status === "unassigned" && (
@@ -319,6 +321,8 @@ export default function Track() {
               </div>
             </div>
           )}
+          {/* Development only: sign in as this professional to see their side. */}
+          <TestLogin login={b.professional?.testLogin} />
 
           <div className="co-card track-details">
             <h3>Booking details</h3>

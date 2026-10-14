@@ -1,3 +1,4 @@
+const { testLoginOf } = require("../lib/testLogin");
 const { Schema, model } = require("mongoose");
 
 const PAYMENT_METHODS = ["cash", "upi"];
@@ -148,6 +149,7 @@ const proCard = (pro) =>
         rating: Math.round((pro.provider?.rating ?? 4.8) * 100) / 100,
         ratingCount: pro.provider?.ratingCount || 0,
         jobsDone: pro.provider?.jobsDone || 0,
+        testLogin: testLoginOf(pro),
       }
     : null;
 
@@ -167,6 +169,8 @@ bookingSchema.methods.toPublic = function toPublic({ forCustomer = false, retryC
     amountDue: this.amountDue(),
     payment: { method: payment.method, status: payment.status, collectedAs: payment.collectedAs || null },
     professional: proCard(this.professional),
+    // For the professional's screens, when the customer is loaded: a seeded customer's test login.
+    ...(this.populated("user") && { customerTestLogin: testLoginOf(this.user) }),
     tracking: position(this.tracking),
     dispatch: ["searching", "unassigned"].includes(status)
       ? {
@@ -176,7 +180,7 @@ bookingSchema.methods.toPublic = function toPublic({ forCustomer = false, retryC
           offerExpiresAt: d.offerExpiresAt || null,
           retryAt: status === "unassigned" && d.exhaustedAt ? new Date(d.exhaustedAt.getTime() + retryCooldownMs) : null,
           // Development only: who has the request right now, to make testing easy.
-          ...(SHOW_OFFEREE && d.offeredTo?.email && { offeredTo: { name: d.offeredTo.name, email: d.offeredTo.email } }),
+          ...(SHOW_OFFEREE && d.offeredTo?.email && { offeredTo: { name: d.offeredTo.name, email: d.offeredTo.email, testLogin: testLoginOf(d.offeredTo) } }),
         }
       : null,
     otp:

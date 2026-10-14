@@ -9,14 +9,14 @@ const { notify } = require("../lib/notify");
 const { slotInput } = require("../lib/slots");
 const { User } = require("../models/User");
 
-const PRO_FIELDS = "name phone avatar provider.rating provider.ratingCount provider.jobsDone";
+const PRO_FIELDS = "name email phone avatar provider.rating provider.ratingCount provider.jobsDone +testPassword";
 
 /** A booking the user may see: their own, or one assigned to them as the professional. */
 async function viewableBooking(id, user) {
   const booking = await Booking.findById(id)
     .select("+otp.code")
     .populate("professional", PRO_FIELDS)
-    .populate("dispatch.offeredTo", "name email")
+    .populate("dispatch.offeredTo", "name email +testPassword")
     .catch(() => null);
   const mine = booking && (booking.user.equals(user._id) || booking.professional?._id.equals(user._id));
   if (!mine) throw httpError(404, "That booking doesn't exist.");

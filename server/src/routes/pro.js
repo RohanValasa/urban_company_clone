@@ -103,7 +103,11 @@ function proRouter({ session, dispatch, idChecks, sendSms, seal, ai, aiLimiter }
   });
 
   router.get("/jobs", async (req, res) => {
-    const jobs = await Booking.find({ professional: req.user._id }).sort({ slot: -1 }).limit(100);
+    const jobs = await Booking.find({ professional: req.user._id })
+      .sort({ slot: -1 })
+      .limit(100)
+      // Only for a seeded test customer's login on development servers.
+      .populate("user", "email +testPassword");
     res.json({ jobs: jobs.map((b) => b.toPublic()) });
   });
 

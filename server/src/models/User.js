@@ -63,6 +63,8 @@ const userSchema = new Schema(
     // Google accounts start without a phone number, so it is only unique when set.
     phone: { type: String, unique: true, sparse: true },
     passwordHash: { type: String, select: false },
+    // Seeded test accounts only (npm run seed): shown on development servers so testers can sign in as them.
+    testPassword: { type: String, select: false },
     googleId: { type: String, unique: true, sparse: true },
     avatar: { type: String },
     address: { type: String, trim: true, maxlength: 200, default: "" },

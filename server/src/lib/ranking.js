@@ -1,5 +1,6 @@
 const { User } = require("../models/User");
 const { distanceKm } = require("./geo");
+const { testLoginOf } = require("./testLogin");
 
 /**
  * Who's best for a job: higher rating first (to one decimal, so 4.86 and 4.84
@@ -34,7 +35,7 @@ async function coveringProviders({ skills, lat, lng, exclude }) {
       "provider.payout.method": { $exists: true },
       "provider.skills": { $all: skills },
     },
-    "name email avatar provider"
+    "name email avatar provider +testPassword"
   );
   return pros
     .filter((p) => p.provider.area?.lat != null && !(exclude && p._id.equals(exclude)))
@@ -58,6 +59,8 @@ function publicCard({ pro, km }, flags = {}) {
     about: (p.about || "").slice(0, 160),
     skills: p.skills,
     online: Boolean(p.online),
+    isNew: !p.ratingCount,
+    testLogin: testLoginOf(pro),
     ...flags,
   };
 }

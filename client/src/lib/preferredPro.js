@@ -19,6 +19,9 @@ const writeAll = (all) => {
   window.dispatchEvent(new Event("servify:preferred-pro"));
 };
 
+/** Where a choice is kept: a service page slug, or a home-page card's category. */
+export const prefKey = ({ sub, category }) => sub || (category ? `cat:${category}` : "");
+
 /** The chosen professional for a service (slug), or null. */
 export const preferredFor = (service) => readAll()[service] || null;
 

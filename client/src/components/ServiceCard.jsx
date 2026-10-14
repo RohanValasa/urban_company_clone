@@ -1,4 +1,6 @@
+import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import ServiceSheet from "./ServiceSheet";
 import Tilt from "./motion/Tilt";
 import { Art } from "./Art";
 import { useCart } from "../context/CartContext";
@@ -15,11 +17,19 @@ export default function ServiceCard({ service }) {
   const { name, price, mrp, rating, count, image, instant, off } = service;
   const { addItem, setQty, qtyOf } = useCart();
   const qty = qtyOf(service._id);
+  const [open, setOpen] = useState(false);
 
   return (
     <motion.div className="card-shell" variants={cardVariants}>
       <Tilt className="card" max={8} lift={10}>
-        <div className="card-img-wrap">
+        <div
+          className="card-img-wrap card-open"
+          role="button"
+          tabIndex={0}
+          aria-label={`${name}: details and professionals near you`}
+          onClick={() => setOpen(true)}
+          onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), setOpen(true))}
+        >
           <motion.div
             className="card-img"
             whileHover={{ scale: 1.08 }}
@@ -30,7 +40,8 @@ export default function ServiceCard({ service }) {
           {off && <span className="card-off">{off}</span>}
         </div>
 
-        <h3 className="card-title">{name}</h3>
+        <h3 className="card-title card-open" onClick={() => setOpen(true)}>{name}</h3>
+        <button type="button" className="card-pros" onClick={() => setOpen(true)}>👷 See professionals near you</button>
 
         <div className="card-meta">
           <span className="card-rating">★ {rating}</span>
@@ -83,6 +94,7 @@ export default function ServiceCard({ service }) {
           </AnimatePresence>
         </div>
       </Tilt>
+      <ServiceSheet service={open ? service : null} onClose={() => setOpen(false)} />
     </motion.div>
   );
 }

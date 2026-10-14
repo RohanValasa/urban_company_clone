@@ -11,6 +11,7 @@ import { getConfig } from "../lib/config";
 import { addressLine, rupees } from "../lib/format";
 import { formatSlot } from "../lib/slots";
 import { compressImage } from "../lib/image";
+import TestLogin from "../components/TestLogin";
 
 const STATUS_LABEL = {
   assigned: "Accepted",
@@ -408,6 +409,7 @@ export default function ProfessionalDashboard() {
                 </div>
                 <div className="job-customer">
                   <span>👤 {j.customerName}</span>
+                  <TestLogin login={j.customerTestLogin} who="customer" />
                   {j.note && <span className="job-note" dir="auto">📝 {j.note}</span>}
                   <span>📍 {addressLine(j.address)}</span>
                   <span>

@@ -20,7 +20,7 @@ const { SKILLS } = require("../src/lib/skills");
 const { distanceKm } = require("../src/lib/geo");
 
 const DEMO_DOMAINS = ["mailbox.test", "inbox.test", "postbox.test", "letters.test"];
-const DEMO_EMAIL = /@(mailbox|inbox|postbox|letters)\.test$/;
+const { TEST_EMAIL: DEMO_EMAIL } = require("../src/lib/testLogin");
 // Demo passwords are throwaway, so a lower bcrypt cost keeps seeding quick.
 const BCRYPT_COST = 10;
 
@@ -196,6 +196,8 @@ async function main() {
         phone: c.phone,
         role: "customer",
         passwordHash: await hash(c.password),
+        // Shown on development servers so testers can switch to this account.
+        testPassword: c.password,
         addresses: [c.address],
       }))
     )
@@ -208,6 +210,7 @@ async function main() {
         phone: p.phone,
         role: "professional",
         passwordHash: await hash(p.password),
+        testPassword: p.password,
         provider: {
           skills: p.skills,
           experienceYears: p.years,
@@ -242,6 +245,12 @@ async function main() {
     "Test professionals are already verified and online. They skip the ID upload;",
     "a real professional who signs up has to fill in every detail and upload an ID",
     "that the AI checks before they can get jobs.",
+    "",
+    "Shortcut on your PC: the app shows each test professional's login on their",
+    "card (Top professionals near you, and \"your provider\" on a booking), and each",
+    "test customer's login on the professional's job, so you can switch sides",
+    "quickly. Only these test accounts show it, and never on a production server",
+    "(SHOW_TEST_LOGINS=false turns it off).",
     "",
     "How jobs are matched: a booking goes first to the professional the customer",
     "picked (if any), then to the best rated nearby professional who offers the",

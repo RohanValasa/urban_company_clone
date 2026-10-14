@@ -92,6 +92,17 @@ Passwords are `Customer@001` … `Customer@050` and `Provider@001` …
 `Provider@154`. The emails end in `.test`, so they can never reach a real
 inbox.
 
+**Switching sides while testing:** on a development server the app shows each
+test professional's login on their card in "Top professionals near you" (on
+service pages, in Ask AI, and when you open any home-page service card), under
+"your provider" on a booking, and for whoever has the request while it's being
+offered. A professional's job shows the test customer's login too. Only the
+seeded `.test` accounts carry a test password; real sign-ups never show one, and
+a production server never shows any (`SHOW_TEST_LOGINS=false` hides them in
+development too). Professionals who sign up for real are recommended by their
+services and area like everyone else, marked "New on Servify" until their first
+review.
+
 The test professionals are already verified, so they skip the ID upload. Real
 sign-ups have to go through it. Re-running the seed recreates the same accounts
 and deletes only their bookings.
