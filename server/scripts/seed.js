@@ -1,6 +1,8 @@
 // Fills the database with demo accounts for trying Servify end to end:
 // 50 customers and 100 approved professionals, mostly in Hyderabad and the rest
-// in towns across Telangana.
+// in towns across Telangana, plus extra professionals wherever a service would
+// otherwise have nobody in reach (so any address in Greater Hyderabad, outskirts
+// included, finds someone for every service).
 //
 //   npm run seed
 //
@@ -15,6 +17,7 @@ const config = require("../src/config");
 const { User } = require("../src/models/User");
 const { Booking } = require("../src/models/Booking");
 const { SKILLS } = require("../src/lib/skills");
+const { distanceKm } = require("../src/lib/geo");
 
 const DEMO_DOMAINS = ["mailbox.test", "inbox.test", "postbox.test", "letters.test"];
 const DEMO_EMAIL = /@(mailbox|inbox|postbox|letters)\.test$/;
@@ -45,6 +48,15 @@ const AREAS = [
   ["Charminar", 17.3616, 78.4747], ["Malakpet", 17.3747, 78.5038], ["Dilsukhnagar", 17.3687, 78.5247],
   ["LB Nagar", 17.3457, 78.5522], ["Uppal", 17.4058, 78.5591], ["Tarnaka", 17.4281, 78.5383],
   ["Habsiguda", 17.4182, 78.5434], ["Kompally", 17.5367, 78.4846],
+].map(([name, lat, lng]) => ({ name, lat, lng, city: "Hyderabad" }));
+
+// Outskirts of Greater Hyderabad. With AREAS, these are the places checked so
+// every service has someone who travels there.
+const OUTSKIRTS = [
+  ["Abdullapurmet", 17.3076, 78.639], ["Turkayamjal", 17.2817, 78.5967], ["Hayathnagar", 17.3266, 78.6048],
+  ["Ibrahimpatnam", 17.1886, 78.6497], ["Shamshabad", 17.2403, 78.4294], ["Medchal", 17.6297, 78.4814],
+  ["Patancheru", 17.5332, 78.2647], ["Ghatkesar", 17.4502, 78.6847], ["Kokapet", 17.397, 78.326],
+  ["Bachupally", 17.5432, 78.3633],
 ].map(([name, lat, lng]) => ({ name, lat, lng, city: "Hyderabad" }));
 
 // Towns elsewhere in Telangana: three professionals and one customer each.
@@ -145,6 +157,36 @@ async function main() {
     });
   }
 
+  // Fill the gaps: for every place in and around Hyderabad and every service,
+  // make sure someone travels there (with 1 km to spare). Picked without the
+  // random sequence, so the first 100 accounts stay exactly the same.
+  const firstExtra = providers.length + 1;
+  const reaches = (p, place) => distanceKm(place, p.area) <= p.radiusKm - 1;
+  for (const place of [...AREAS, ...OUTSKIRTS]) {
+    for (const skill of SKILLS) {
+      if (providers.some((p) => p.skills.includes(skill.key) && reaches(p, place))) continue;
+      const i = providers.length + 1;
+      const first = FIRST[(i * 7) % FIRST.length];
+      const last = LAST[(i * 11) % LAST.length];
+      const years = 2 + ((i * 5) % 12);
+      providers.push({
+        name: `${first} ${last}`,
+        email: emailFor(first, last, i + 50),
+        password: `Provider@${pad(i)}`,
+        phone: `81${String(i).padStart(8, "0")}`,
+        area: place,
+        skills: [skill.key],
+        radiusKm: 12,
+        years,
+        about: ABOUT[i % ABOUT.length](years, skill.label.toLowerCase()),
+        rating: Math.round((4.5 + ((i * 29) % 45) / 100) * 100) / 100,
+        ratingCount: 15 + ((i * 37) % 380),
+        jobsDone: 15 + ((i * 37) % 380) + ((i * 53) % 150),
+        language: ["English", "Telugu", "Hindi", "Urdu"][i % ABOUT.length],
+      });
+    }
+  }
+
   const hash = (pw) => bcrypt.hash(pw, BCRYPT_COST);
   await User.insertMany(
     await Promise.all(
@@ -207,9 +249,11 @@ async function main() {
     "",
     `Most accounts are in Hyderabad. Professionals ${101 - IN_TOWNS.providers}-100 (three per town) and customers`,
     `${51 - IN_TOWNS.customers}-50 (one per town) are in: ${TOWNS.map((t) => t.name).join(", ")}.`,
+    `Professionals ${firstExtra}-${providers.length} fill the gaps, so every service has someone who travels to`,
+    `every area of Hyderabad and its outskirts (${OUTSKIRTS.map((t) => t.name).join(", ")}).`,
     "",
     rule,
-    `PROFESSIONALS (${providers.length})   password pattern: Provider@001 ... Provider@100`,
+    `PROFESSIONALS (${providers.length})   password pattern: Provider@001 ... Provider@${pad(providers.length)}`,
     rule,
     "",
     ...providers.flatMap((p, i) => [

@@ -76,16 +76,20 @@ For automatic confirmation you'd need a payment gateway such as Razorpay.
 
 ### Test accounts
 
-`npm run seed` in `server/` creates 50 customers and 100 professionals across
+`npm run seed` in `server/` creates 50 customers and 154 professionals across
 Telangana and writes every login to [`TEST_ACCOUNTS.txt`](TEST_ACCOUNTS.txt),
 which you can open in Notepad. For each professional it lists their expertise,
 experience, base and travel distance, rating, jobs done and languages. Most
 accounts are in Hyderabad; professionals 77–100 and customers 43–50 are in
 Warangal, Karimnagar, Nizamabad, Khammam, Nalgonda, Mahbubnagar, Siddipet and
-Adilabad.
+Adilabad. Professionals 101–154 fill the gaps, so every service has someone who
+travels to every area of Hyderabad and its outskirts (Abdullapurmet,
+Turkayamjal, Hayathnagar, Ibrahimpatnam, Shamshabad, Medchal, Patancheru,
+Ghatkesar, Kokapet, Bachupally). The district towns have only three
+professionals each, so some services there show "No professionals near you".
 
 Passwords are `Customer@001` … `Customer@050` and `Provider@001` …
-`Provider@100`. The emails end in `.test`, so they can never reach a real
+`Provider@154`. The emails end in `.test`, so they can never reach a real
 inbox.
 
 The test professionals are already verified, so they skip the ID upload. Real
