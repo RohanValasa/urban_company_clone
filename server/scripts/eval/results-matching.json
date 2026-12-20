@@ -1,0 +1,94 @@
+{
+  "when": "2026-12-20T12:20:26.589Z",
+  "professionals": {
+    "total": 154,
+    "original": 100
+  },
+  "points": 408,
+  "trials": 3672,
+  "coverage": {
+    "original": 36.24727668845316,
+    "withGapFilling": 84.23202614379085,
+    "byRing": {
+      "outer (20–30 km)": {
+        "trials": 2061,
+        "originalCovered": 13.731198447355652,
+        "covered": 75.88549247937894,
+        "medianCandidates": 1
+      },
+      "middle (12–20 km)": {
+        "trials": 981,
+        "originalCovered": 47.60448521916412,
+        "covered": 95.61671763506627,
+        "medianCandidates": 2
+      },
+      "core (≤12 km)": {
+        "trials": 558,
+        "originalCovered": 98.2078853046595,
+        "covered": 100,
+        "medianCandidates": 5
+      },
+      "Telangana towns": {
+        "trials": 72,
+        "originalCovered": 45.833333333333336,
+        "covered": 45.833333333333336,
+        "medianCandidates": 0
+      }
+    }
+  },
+  "policies": {
+    "nearest": {
+      "meanKm": 6.199166139167753,
+      "p90Km": 10.205858172044334,
+      "meanRating": 4.727048173294562,
+      "meanJobs": 275.8826382153249,
+      "meanExperience": 7.715809893307468,
+      "distinctPros": 153,
+      "gini": 0.46858427702268635
+    },
+    "rating-then-distance": {
+      "meanKm": 7.03969035434767,
+      "p90Km": 10.841244210665408,
+      "meanRating": 4.77380536695766,
+      "meanJobs": 276.26091173617846,
+      "meanExperience": 7.733915292596185,
+      "distinctPros": 129,
+      "gini": 0.5706202946746108
+    },
+    "pick-score": {
+      "meanKm": 6.722630478607369,
+      "p90Km": 10.619749135494134,
+      "meanRating": 4.757859683155527,
+      "meanJobs": 298.13611380536696,
+      "meanExperience": 8.191723246039444,
+      "distinctPros": 133,
+      "gini": 0.5334731547146678
+    }
+  },
+  "dispatch": {
+    "0.3": {
+      "assignedPct": 48.54122211445199,
+      "meanOffers": 1.6955068004102891,
+      "p95Offers": 4
+    },
+    "0.5": {
+      "assignedPct": 67.97219527966375,
+      "meanOffers": 1.3872182954556265,
+      "p95Offers": 3
+    },
+    "0.7": {
+      "assignedPct": 82.64726802457162,
+      "meanOffers": 1.1891029151736117,
+      "p95Offers": 2
+    },
+    "0.9": {
+      "assignedPct": 94.70999030067895,
+      "meanOffers": 1.0530692501484955,
+      "p95Offers": 1
+    }
+  },
+  "queryMs": {
+    "p50": 2.080085,
+    "p95": 4.000132
+  }
+}

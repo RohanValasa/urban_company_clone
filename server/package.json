@@ -9,7 +9,9 @@
     "test": "node --test --test-concurrency=1",
     "seed": "node scripts/seed.js",
     "ai-check": "node scripts/ai-check.js",
-    "gemini-models": "node scripts/gemini-models.js"
+    "gemini-models": "node scripts/gemini-models.js",
+    "ai-eval": "node scripts/ai-eval.js",
+    "match-eval": "node scripts/match-eval.js"
   },
   "keywords": [],
   "author": "",
