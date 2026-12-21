@@ -1,0 +1,492 @@
+{
+ "trainedAt": "2026-12-21T07:49:14.283Z",
+ "examples": {
+  "generated": 8463,
+  "removedAsNearTestCopies": 73,
+  "train": 7558,
+  "validation": 832
+ },
+ "validationAccuracy": {
+  "intent": 99.6,
+  "lang": 99.8,
+  "hazard": 100
+ },
+ "losses": {
+  "intent": [
+   0.6598,
+   0.0207,
+   0.014,
+   0.0119,
+   0.0107,
+   0.0099,
+   0.0092,
+   0.0087,
+   0.0084,
+   0.008,
+   0.0077,
+   0.0074
+  ],
+  "lang": [
+   0.0418,
+   0.0056,
+   0.004,
+   0.0034,
+   0.0028,
+   0.0024,
+   0.0024,
+   0.0022,
+   0.002,
+   0.0019,
+   0.0018,
+   0.0018
+  ],
+  "hazard": [
+   0.0458,
+   0.0024,
+   0.0016,
+   0.0012,
+   0.001,
+   0.0009,
+   0.0008,
+   0.0007,
+   0.0007,
+   0.0006,
+   0.0006,
+   0.0006
+  ]
+ },
+ "classes": {
+  "intent": [
+   "ac",
+   "ants-bedbugs-control",
+   "bathroom-cleaning",
+   "become_professional",
+   "booking_status",
+   "bot_identity",
+   "cancel_booking",
+   "carpenter",
+   "chimney",
+   "cockroach-control",
+   "contact_support",
+   "electrician",
+   "emergency_gas",
+   "festive-lights",
+   "full-home-cleaning",
+   "furniture-assembly",
+   "geyser",
+   "goodbye",
+   "greeting",
+   "hair-studio-women",
+   "how_to_book",
+   "kitchen-cleaning",
+   "languages",
+   "laptop",
+   "living-bedroom-cleaning",
+   "makeup-styling",
+   "massage-men",
+   "microwave",
+   "no_professional",
+   "offers",
+   "otp",
+   "out_of_scope",
+   "painting",
+   "payment_methods",
+   "plumber",
+   "price",
+   "rate_professional",
+   "refrigerator",
+   "refund",
+   "reschedule",
+   "salon-men",
+   "salon-women",
+   "service_area",
+   "spa-women",
+   "stove",
+   "television",
+   "termite-control",
+   "thanks",
+   "tile-grouting",
+   "timings",
+   "track_professional",
+   "vague",
+   "verified_pros",
+   "wall-panels",
+   "washing-machine",
+   "water-purifier"
+  ],
+  "lang": [
+   "en",
+   "hi",
+   "hi-latin",
+   "te",
+   "te-latin",
+   "ur"
+  ],
+  "hazard": [
+   "electric",
+   "gas",
+   "none",
+   "water"
+  ]
+ },
+ "perIntent": {
+  "ac": 203,
+  "washing-machine": 196,
+  "refrigerator": 201,
+  "television": 204,
+  "chimney": 204,
+  "microwave": 204,
+  "stove": 204,
+  "laptop": 204,
+  "water-purifier": 204,
+  "geyser": 202,
+  "electrician": 194,
+  "festive-lights": 204,
+  "plumber": 200,
+  "tile-grouting": 204,
+  "carpenter": 201,
+  "furniture-assembly": 199,
+  "wall-panels": 204,
+  "painting": 204,
+  "bathroom-cleaning": 203,
+  "kitchen-cleaning": 202,
+  "living-bedroom-cleaning": 202,
+  "full-home-cleaning": 203,
+  "cockroach-control": 200,
+  "termite-control": 203,
+  "ants-bedbugs-control": 202,
+  "salon-women": 202,
+  "spa-women": 204,
+  "hair-studio-women": 204,
+  "makeup-styling": 204,
+  "salon-men": 204,
+  "massage-men": 204,
+  "greeting": 87,
+  "thanks": 84,
+  "goodbye": 87,
+  "bot_identity": 87,
+  "how_to_book": 83,
+  "cancel_booking": 85,
+  "reschedule": 83,
+  "refund": 80,
+  "payment_methods": 85,
+  "offers": 83,
+  "price": 83,
+  "booking_status": 80,
+  "track_professional": 85,
+  "otp": 78,
+  "verified_pros": 83,
+  "service_area": 80,
+  "no_professional": 80,
+  "become_professional": 80,
+  "rate_professional": 80,
+  "timings": 85,
+  "languages": 80,
+  "contact_support": 80,
+  "out_of_scope": 84,
+  "vague": 87,
+  "emergency_gas": 128
+ },
+ "perLanguage": {
+  "en": 1599,
+  "te": 1183,
+  "te-latin": 1588,
+  "hi": 1256,
+  "hi-latin": 1593,
+  "ur": 1171
+ },
+ "removed": [
+  {
+   "text": "hall ka AC paani tapak raha hai",
+   "similarTo": "AC se paani tapak raha hai"
+  },
+  {
+   "text": "washing machine spin avvatledu",
+   "similarTo": "washing machine on avvatledu"
+  },
+  {
+   "text": "maa washing machine door open avvatledu",
+   "similarTo": "washing machine on avvatledu"
+  },
+  {
+   "text": "maa washing machine on avvatledu",
+   "similarTo": "washing machine on avvatledu"
+  },
+  {
+   "text": "washing machine work avvatledu",
+   "similarTo": "washing machine on avvatledu"
+  },
+  {
+   "text": "washing mechine spin avvatledu",
+   "similarTo": "washing machine on avvatledu"
+  },
+  {
+   "text": "washing mechine on avvatledu",
+   "similarTo": "washing machine on avvatledu"
+  },
+  {
+   "text": "मेरा वॉशिंग मशीन नीचे से पानी लीक हो रहा है",
+   "similarTo": "वॉशिंग मशीन से पानी लीक हो रहा है"
+  },
+  {
+   "text": "मेरा वाशिंग मशीन नीचे से पानी लीक हो रहा है",
+   "similarTo": "वॉशिंग मशीन से पानी लीक हो रहा है"
+  },
+  {
+   "text": "मेरा फ्रिज बर्फ़ नहीं जम रही",
+   "similarTo": "फ्रिज में बर्फ़ नहीं जम रही"
+  },
+  {
+   "text": "ہمارا فریج کام نہیں کر رہا",
+   "similarTo": "فریج کام نہیں کر رہا"
+  },
+  {
+   "text": "فریج کام نہیں کر رہا, فریج مکینک چاہیے",
+   "similarTo": "فریج کام نہیں کر رہا"
+  },
+  {
+   "text": "गीज़र गरम पानी नहीं आ रहा",
+   "similarTo": "गीज़र से गरम पानी नहीं आ रहा"
+  },
+  {
+   "text": "میرا گیزر گرم پانی نہیں آ رہا",
+   "similarTo": "گیزر سے گرم پانی نہیں آ رہا"
+  },
+  {
+   "text": "స్విచ్ నిప్పు రవ్వలు వస్తున్నాయి",
+   "similarTo": "స్విచ్ బోర్డ్ నుండి నిప్పు రవ్వలు వస్తున్నాయి"
+  },
+  {
+   "text": "మా స్విచ్ బోర్డ్ నిప్పు రవ్వలు వస్తున్నాయి",
+   "similarTo": "స్విచ్ బోర్డ్ నుండి నిప్పు రవ్వలు వస్తున్నాయి"
+  },
+  {
+   "text": "switch board spark vastundi",
+   "similarTo": "switch board lo nunchi spark vastundi"
+  },
+  {
+   "text": "हमारा स्विच बोर्ड चिंगारी निकल रही है",
+   "similarTo": "स्विच बोर्ड से चिंगारी निकल रही है"
+  },
+  {
+   "text": "hamara switch chingari nikal rahi hai",
+   "similarTo": "switch board se chingari nikal rahi hai"
+  },
+  {
+   "text": "ghar ka switch board chingari nikal rahi hai",
+   "similarTo": "switch board se chingari nikal rahi hai"
+  },
+  {
+   "text": "switch board chingari nikal rahi hai, electrician chahiye",
+   "similarTo": "switch board se chingari nikal rahi hai"
+  },
+  {
+   "text": "سوئچ کام نہیں کر رہا",
+   "similarTo": "فریج کام نہیں کر رہا"
+  },
+  {
+   "text": "بیڈروم کا سوئچ بورڈ چنگاری نکل رہی ہے",
+   "similarTo": "سوئچ بورڈ سے چنگاری نکل رہی ہے"
+  },
+  {
+   "text": "ساکٹ کام نہیں کر رہا",
+   "similarTo": "فریج کام نہیں کر رہا"
+  },
+  {
+   "text": "बेडरूम का नल टपक रहा है",
+   "similarTo": "बाथरूम का नल टपक रहा है"
+  },
+  {
+   "text": "hall ka nal leak ho raha hai",
+   "similarTo": "bathroom ka nal leak ho raha hai"
+  },
+  {
+   "text": "bathroom ka nal overflow ho raha hai",
+   "similarTo": "bathroom ka nal leak ho raha hai"
+  },
+  {
+   "text": "باتھ روم کا نل لیک ہو رہا ہے",
+   "similarTo": "باتھ روم کا نل ٹپک رہا ہے"
+  },
+  {
+   "text": "మా తలుపు సరిగ్గా మూసుకోవడం లేదు",
+   "similarTo": "బెడ్ రూమ్ తలుపు సరిగ్గా మూసుకోవడం లేదు"
+  },
+  {
+   "text": "रसोई का दरवाज़ा टूट गया है",
+   "similarTo": "अलमारी का दरवाज़ा टूट गया है"
+  },
+  {
+   "text": "हमारा अलमारी का दरवाज़ा टूट गया है",
+   "similarTo": "अलमारी का दरवाज़ा टूट गया है"
+  },
+  {
+   "text": "నా కొత్త మంచం ఫిట్టింగ్ చేయాలి",
+   "similarTo": "కొత్త మంచం ఫిట్టింగ్ చేయాలి"
+  },
+  {
+   "text": "నా కొత్త మంచం ఫిట్టింగ్ చేయాలి త్వరగా పంపండి",
+   "similarTo": "కొత్త మంచం ఫిట్టింగ్ చేయాలి"
+  },
+  {
+   "text": "kotha bed assemble cheyali",
+   "similarTo": "kotha cot assemble cheyali"
+  },
+  {
+   "text": "naya bed assemble karna hai",
+   "similarTo": "naya bed assemble karna hai"
+  },
+  {
+   "text": "ہمارا نیا بیڈ فٹ کرنا ہے",
+   "similarTo": "نیا بیڈ فٹ کرنا ہے"
+  },
+  {
+   "text": "हमारा बाथरूम की सफाई चाहिए",
+   "similarTo": "बाथरूम की गहरी सफाई चाहिए"
+  },
+  {
+   "text": "వంటగది వాసన వస్తోంది",
+   "similarTo": "వంటగదిలో గ్యాస్ వాసన వస్తోంది"
+  },
+  {
+   "text": "کچن کی صفائی چاہیے",
+   "similarTo": "صوفہ کی صفائی چاہیے"
+  },
+  {
+   "text": "सोफा बहुत गंदा है",
+   "similarTo": "सोफा बहुत गंदा है, साफ करवाना है"
+  },
+  {
+   "text": "صوفہ کی صفائی چاہیے",
+   "similarTo": "صوفہ کی صفائی چاہیے"
+  },
+  {
+   "text": "mottham illu clean cheyali",
+   "similarTo": "illu motham deep clean cheyali"
+  },
+  {
+   "text": "నా బొద్దింకలు ఎక్కువగా ఉన్నాయి",
+   "similarTo": "వంటగదిలో బొద్దింకలు ఎక్కువగా ఉన్నాయి"
+  },
+  {
+   "text": "హలో, నా బొద్దింకలు ఎక్కువగా ఉన్నాయి",
+   "similarTo": "వంటగదిలో బొద్దింకలు ఎక్కువగా ఉన్నాయి"
+  },
+  {
+   "text": "అండి, నా బొద్దింకలు ఎక్కువగా ఉన్నాయి",
+   "similarTo": "వంటగదిలో బొద్దింకలు ఎక్కువగా ఉన్నాయి"
+  },
+  {
+   "text": "సార్, నా బొద్దింకలు ఎక్కువగా ఉన్నాయి",
+   "similarTo": "వంటగదిలో బొద్దింకలు ఎక్కువగా ఉన్నాయి"
+  },
+  {
+   "text": "deemak lag gayi hai",
+   "similarTo": "almari me deemak lag gayi hai"
+  },
+  {
+   "text": "maa chimalu ekkuva unnayi",
+   "similarTo": "intlo chimalu ekkuva ga unnayi"
+  },
+  {
+   "text": "ہمارا کھٹمل بستر میں ہیں",
+   "similarTo": "بستر میں کھٹمل ہیں"
+  },
+  {
+   "text": "facial cheyinchukovali",
+   "similarTo": "repu intlo facial cheyinchukovali"
+  },
+  {
+   "text": "facial cheyinchukovali repu morning",
+   "similarTo": "repu intlo facial cheyinchukovali"
+  },
+  {
+   "text": "hello",
+   "similarTo": "hello"
+  },
+  {
+   "text": "hello?",
+   "similarTo": "hello"
+  },
+  {
+   "text": "నమస్తే",
+   "similarTo": "నమస్తే"
+  },
+  {
+   "text": "నమస్తే?",
+   "similarTo": "నమస్తే"
+  },
+  {
+   "text": "hello anna ndi",
+   "similarTo": "hello andi"
+  },
+  {
+   "text": "hello anna andi",
+   "similarTo": "hello andi"
+  },
+  {
+   "text": "नमस्ते",
+   "similarTo": "नमस्ते"
+  },
+  {
+   "text": "नमस्ते?",
+   "similarTo": "नमस्ते"
+  },
+  {
+   "text": "नमस्ते जी",
+   "similarTo": "नमस्ते"
+  },
+  {
+   "text": "hello ji",
+   "similarTo": "hello"
+  },
+  {
+   "text": "hi bhai",
+   "similarTo": "hi bhai"
+  },
+  {
+   "text": "hello ji?",
+   "similarTo": "hello"
+  },
+  {
+   "text": "thank you",
+   "similarTo": "thank you anna"
+  },
+  {
+   "text": "آپ کا بہت شکریہ",
+   "similarTo": "بہت شکریہ"
+  },
+  {
+   "text": "آپ کا بہت شکریہ؟",
+   "similarTo": "بہت شکریہ"
+  },
+  {
+   "text": "ओटीपी कहाँ मिलेगा?",
+   "similarTo": "ओटीपी कब मिलेगा?"
+  },
+  {
+   "text": "ओटीपी कहाँ मिलेगा??",
+   "similarTo": "ओटीपी कब मिलेगा?"
+  },
+  {
+   "text": "what is the capital of India",
+   "similarTo": "What is the capital of France?"
+  },
+  {
+   "text": "smell of gas in the kitchen",
+   "similarTo": "Smell of gas near the cylinder in the kitchen"
+  },
+  {
+   "text": "గ్యాస్ వాసన వస్తోంది",
+   "similarTo": "వంటగదిలో గ్యాస్ వాసన వస్తోంది"
+  },
+  {
+   "text": "gas smell vastundi",
+   "similarTo": "kitchen lo gas smell vastundi"
+  },
+  {
+   "text": "Hello gas smell vastundi",
+   "similarTo": "kitchen lo gas smell vastundi"
+  }
+ ]
+}
