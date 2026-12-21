@@ -1,0 +1,377 @@
+[
+ {
+  "lang": "en",
+  "text": "hey there",
+  "intent": "greeting"
+ },
+ {
+  "lang": "en",
+  "text": "thanks a lot, that was quick",
+  "intent": "thanks"
+ },
+ {
+  "lang": "en",
+  "text": "ok bye",
+  "intent": "goodbye"
+ },
+ {
+  "lang": "en",
+  "text": "am I talking to a real person?",
+  "intent": "bot_identity"
+ },
+ {
+  "lang": "en",
+  "text": "how does booking work on this app",
+  "intent": "how_to_book"
+ },
+ {
+  "lang": "en",
+  "text": "how can I cancel the booking I made yesterday",
+  "intent": "cancel_booking"
+ },
+ {
+  "lang": "en",
+  "text": "can I move my appointment to Sunday instead",
+  "intent": "reschedule"
+ },
+ {
+  "lang": "en",
+  "text": "do you take cash or only online payment",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "en",
+  "text": "is there any discount code for first order",
+  "intent": "offers"
+ },
+ {
+  "lang": "en",
+  "text": "how much will it cost roughly",
+  "intent": "price"
+ },
+ {
+  "lang": "en",
+  "text": "where can I see my bookings",
+  "intent": "booking_status"
+ },
+ {
+  "lang": "en",
+  "text": "the technician hasn't reached yet, where is he",
+  "intent": "track_professional"
+ },
+ {
+  "lang": "en",
+  "text": "what is this 4 digit code I got",
+  "intent": "otp"
+ },
+ {
+  "lang": "en",
+  "text": "are your workers background verified?",
+  "intent": "verified_pros"
+ },
+ {
+  "lang": "en",
+  "text": "do you provide service in Vijayawada",
+  "intent": "service_area"
+ },
+ {
+  "lang": "en",
+  "text": "it says no professionals near you, what now",
+  "intent": "no_professional"
+ },
+ {
+  "lang": "en",
+  "text": "I want to join as an electrician on your platform",
+  "intent": "become_professional"
+ },
+ {
+  "lang": "en",
+  "text": "how do I give stars to the professional",
+  "intent": "rate_professional"
+ },
+ {
+  "lang": "en",
+  "text": "what are your working hours",
+  "intent": "timings"
+ },
+ {
+  "lang": "en",
+  "text": "which languages can I type in",
+  "intent": "languages"
+ },
+ {
+  "lang": "en",
+  "text": "the guy who came was very rude, I want to complain",
+  "intent": "contact_support"
+ },
+ {
+  "lang": "en",
+  "text": "tell me a joke",
+  "intent": "out_of_scope"
+ },
+ {
+  "lang": "te",
+  "text": "నమస్కారం అండి",
+  "intent": "greeting"
+ },
+ {
+  "lang": "te",
+  "text": "ధన్యవాదాలు",
+  "intent": "thanks"
+ },
+ {
+  "lang": "te",
+  "text": "బుకింగ్ ఎలా క్యాన్సిల్ చేయాలి?",
+  "intent": "cancel_booking"
+ },
+ {
+  "lang": "te",
+  "text": "డబ్బులు ఎలా కట్టాలి? యూపీఐ ఉందా?",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "te",
+  "text": "మీ సేవలు ఏ ఊళ్లలో ఉన్నాయి?",
+  "intent": "service_area"
+ },
+ {
+  "lang": "te",
+  "text": "టెక్నీషియన్ ఎక్కడ ఉన్నాడు? ఇంకా రాలేదు",
+  "intent": "track_professional"
+ },
+ {
+  "lang": "te",
+  "text": "నేను ప్లంబర్ గా మీతో పని చేయాలనుకుంటున్నాను",
+  "intent": "become_professional"
+ },
+ {
+  "lang": "te",
+  "text": "ఓటీపీ ఎవరికి చెప్పాలి?",
+  "intent": "otp"
+ },
+ {
+  "lang": "te",
+  "text": "ఉదయం ఎన్ని గంటల నుండి వస్తారు?",
+  "intent": "timings"
+ },
+ {
+  "lang": "te",
+  "text": "నా డబ్బులు తిరిగి ఎప్పుడు వస్తాయి?",
+  "intent": "refund"
+ },
+ {
+  "lang": "te",
+  "text": "మీరు మనిషా లేక రోబోనా?",
+  "intent": "bot_identity"
+ },
+ {
+  "lang": "te-latin",
+  "text": "hello andi",
+  "intent": "greeting"
+ },
+ {
+  "lang": "te-latin",
+  "text": "thank you anna",
+  "intent": "thanks"
+ },
+ {
+  "lang": "te-latin",
+  "text": "booking cancel ela cheyali",
+  "intent": "cancel_booking"
+ },
+ {
+  "lang": "te-latin",
+  "text": "time marchalante ela",
+  "intent": "reschedule"
+ },
+ {
+  "lang": "te-latin",
+  "text": "cash ivvacha leka upi matrame na",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "te-latin",
+  "text": "mee app lo offers emaina unnaya",
+  "intent": "offers"
+ },
+ {
+  "lang": "te-latin",
+  "text": "worker ekkada unnadu inka raledu",
+  "intent": "track_professional"
+ },
+ {
+  "lang": "te-latin",
+  "text": "otp evariki cheppali",
+  "intent": "otp"
+ },
+ {
+  "lang": "te-latin",
+  "text": "meeru pampe vallu verified ena",
+  "intent": "verified_pros"
+ },
+ {
+  "lang": "te-latin",
+  "text": "nenu kuda carpenter ga join avvali",
+  "intent": "become_professional"
+ },
+ {
+  "lang": "te-latin",
+  "text": "nuvvu robot aa",
+  "intent": "bot_identity"
+ },
+ {
+  "lang": "hi",
+  "text": "हैलो, कोई है?",
+  "intent": "greeting"
+ },
+ {
+  "lang": "hi",
+  "text": "धन्यवाद, बहुत अच्छा काम था",
+  "intent": "thanks"
+ },
+ {
+  "lang": "hi",
+  "text": "मेरी बुकिंग कैसे रद्द करूँ?",
+  "intent": "cancel_booking"
+ },
+ {
+  "lang": "hi",
+  "text": "पेमेंट कैसे करना है?",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "hi",
+  "text": "क्या आप वारंगल में भी सर्विस देते हैं?",
+  "intent": "service_area"
+ },
+ {
+  "lang": "hi",
+  "text": "कारीगर अभी तक नहीं आया",
+  "intent": "track_professional"
+ },
+ {
+  "lang": "hi",
+  "text": "मैं इलेक्ट्रीशियन हूँ, आपके साथ काम करना चाहता हूँ",
+  "intent": "become_professional"
+ },
+ {
+  "lang": "hi",
+  "text": "ओटीपी कब मिलेगा?",
+  "intent": "otp"
+ },
+ {
+  "lang": "hi",
+  "text": "सर्विस के बाद रेटिंग कैसे दूँ?",
+  "intent": "rate_professional"
+ },
+ {
+  "lang": "hi",
+  "text": "पैसे वापस कब मिलेंगे?",
+  "intent": "refund"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "hi bhai",
+  "intent": "greeting"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "shukriya",
+  "intent": "thanks"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "booking cancel karni hai",
+  "intent": "cancel_booking"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "kya main time badal sakta hoon",
+  "intent": "reschedule"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "payment cash me kar sakte hain?",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "koi coupon code hai kya",
+  "intent": "offers"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "plumber kahan hai abhi tak nahi aaya",
+  "intent": "track_professional"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "otp kisko dena hai",
+  "intent": "otp"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "aapke log verified hote hain kya",
+  "intent": "verified_pros"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "mujhe bhi kaam chahiye, professional kaise banu",
+  "intent": "become_professional"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "aaj mausam kaisa hai",
+  "intent": "out_of_scope"
+ },
+ {
+  "lang": "ur",
+  "text": "آداب",
+  "intent": "greeting"
+ },
+ {
+  "lang": "ur",
+  "text": "بہت شکریہ",
+  "intent": "thanks"
+ },
+ {
+  "lang": "ur",
+  "text": "بکنگ کیسے منسوخ کریں؟",
+  "intent": "cancel_booking"
+ },
+ {
+  "lang": "ur",
+  "text": "ادائیگی کیسے کروں؟",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "ur",
+  "text": "کیا آپ حیدرآباد کے باہر بھی آتے ہیں؟",
+  "intent": "service_area"
+ },
+ {
+  "lang": "ur",
+  "text": "مستری ابھی تک نہیں پہنچا",
+  "intent": "track_professional"
+ },
+ {
+  "lang": "ur",
+  "text": "میں بھی آپ کے ساتھ کام کرنا چاہتا ہوں",
+  "intent": "become_professional"
+ },
+ {
+  "lang": "ur",
+  "text": "او ٹی پی کیا ہے؟",
+  "intent": "otp"
+ },
+ {
+  "lang": "ur",
+  "text": "آپ کس وقت تک کام کرتے ہیں؟",
+  "intent": "timings"
+ },
+ {
+  "lang": "ur",
+  "text": "شکایت کرنی ہے",
+  "intent": "contact_support"
+ }
+]

@@ -11,7 +11,8 @@
     "ai-check": "node scripts/ai-check.js",
     "gemini-models": "node scripts/gemini-models.js",
     "ai-eval": "node scripts/ai-eval.js",
-    "match-eval": "node scripts/match-eval.js"
+    "match-eval": "node scripts/match-eval.js",
+    "train-ai": "node scripts/train-ai.js"
   },
   "keywords": [],
   "author": "",

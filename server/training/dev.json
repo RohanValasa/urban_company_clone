@@ -1,0 +1,317 @@
+[
+ {
+  "lang": "en",
+  "text": "the shower in our bathroom has almost no water pressure",
+  "intent": "plumber"
+ },
+ {
+  "lang": "en",
+  "text": "water is coming out from under the kitchen sink",
+  "intent": "plumber"
+ },
+ {
+  "lang": "en",
+  "text": "my bedroom light keeps flickering and then goes off",
+  "intent": "electrician"
+ },
+ {
+  "lang": "en",
+  "text": "need two new plug points near the TV",
+  "intent": "electrician"
+ },
+ {
+  "lang": "en",
+  "text": "the AC in the hall makes a loud rattling noise",
+  "intent": "ac"
+ },
+ {
+  "lang": "en",
+  "text": "freezer is fine but the bottom part of the fridge is warm",
+  "intent": "refrigerator"
+ },
+ {
+  "lang": "en",
+  "text": "front load washer smells bad and leaves clothes wet",
+  "intent": "washing-machine"
+ },
+ {
+  "lang": "en",
+  "text": "our wooden almirah door has come off its hinge",
+  "intent": "carpenter"
+ },
+ {
+  "lang": "en",
+  "text": "ceiling has water patches every monsoon",
+  "intent": "painting"
+ },
+ {
+  "lang": "en",
+  "text": "cockroaches keep coming out of the drain at night",
+  "intent": "cockroach-control"
+ },
+ {
+  "lang": "en",
+  "text": "the kitchen is full of oil and grime, need a proper clean",
+  "intent": "kitchen-cleaning"
+ },
+ {
+  "lang": "en",
+  "text": "beard trim and haircut for two men",
+  "intent": "salon-men"
+ },
+ {
+  "lang": "en",
+  "text": "threading and a facial for my mother",
+  "intent": "salon-women"
+ },
+ {
+  "lang": "en",
+  "text": "is it possible to get the house cleaned completely before my parents arrive",
+  "intent": "full-home-cleaning"
+ },
+ {
+  "lang": "en",
+  "text": "how do I pay the plumber",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "en",
+  "text": "can I cancel if the guy hasn't left yet",
+  "intent": "cancel_booking"
+ },
+ {
+  "lang": "en",
+  "text": "why should I trust the person coming home",
+  "intent": "verified_pros"
+ },
+ {
+  "lang": "en",
+  "text": "ok thanks that's all",
+  "intent": "thanks"
+ },
+ {
+  "lang": "te",
+  "text": "బెడ్ రూమ్ లైట్ వెలగడం లేదు",
+  "intent": "electrician"
+ },
+ {
+  "lang": "te",
+  "text": "వాష్ బేసిన్ నుండి నీళ్ళు కిందకి కారుతున్నాయి",
+  "intent": "plumber"
+ },
+ {
+  "lang": "te",
+  "text": "ఏసీ ఆన్ చేస్తే శబ్దం బాగా వస్తోంది",
+  "intent": "ac"
+ },
+ {
+  "lang": "te",
+  "text": "కిచెన్ అంతా నూనె మరకలు, శుభ్రం చేయించాలి",
+  "intent": "kitchen-cleaning"
+ },
+ {
+  "lang": "te",
+  "text": "మంచం కాలు విరిగిపోయింది",
+  "intent": "carpenter"
+ },
+ {
+  "lang": "te",
+  "text": "ఇంటికి రంగులు వేయాలి",
+  "intent": "painting"
+ },
+ {
+  "lang": "te",
+  "text": "బుకింగ్ టైమ్ మార్చుకోవచ్చా?",
+  "intent": "reschedule"
+ },
+ {
+  "lang": "te",
+  "text": "ఆఫర్ కోడ్ ఏమైనా ఉందా?",
+  "intent": "offers"
+ },
+ {
+  "lang": "te",
+  "text": "మీ వాళ్ళకి ఐడీ ఉంటుందా?",
+  "intent": "verified_pros"
+ },
+ {
+  "lang": "te-latin",
+  "text": "bathroom shower lo neellu sariga raavatledu",
+  "intent": "plumber"
+ },
+ {
+  "lang": "te-latin",
+  "text": "bedroom light velagatledu",
+  "intent": "electrician"
+ },
+ {
+  "lang": "te-latin",
+  "text": "fridge kinda part challaga ledu",
+  "intent": "refrigerator"
+ },
+ {
+  "lang": "te-latin",
+  "text": "godalaki paint veyinchali dasara mundu",
+  "intent": "painting"
+ },
+ {
+  "lang": "te-latin",
+  "text": "maa almara door oodipoyindi",
+  "intent": "carpenter"
+ },
+ {
+  "lang": "te-latin",
+  "text": "kitchen antha jiddu ga undi clean cheyinchali",
+  "intent": "kitchen-cleaning"
+ },
+ {
+  "lang": "te-latin",
+  "text": "payment ela chestaru cash aa upi aa",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "te-latin",
+  "text": "booking cancel cheste dabbulu potaya",
+  "intent": "cancel_booking"
+ },
+ {
+  "lang": "te-latin",
+  "text": "meeru ye time varaku vastaru",
+  "intent": "timings"
+ },
+ {
+  "lang": "hi",
+  "text": "बाथरूम के शावर में पानी कम आता है",
+  "intent": "plumber"
+ },
+ {
+  "lang": "hi",
+  "text": "बेडरूम की लाइट जलती बुझती रहती है",
+  "intent": "electrician"
+ },
+ {
+  "lang": "hi",
+  "text": "एसी से बहुत आवाज़ आ रही है",
+  "intent": "ac"
+ },
+ {
+  "lang": "hi",
+  "text": "अलमारी का कब्ज़ा टूट गया",
+  "intent": "carpenter"
+ },
+ {
+  "lang": "hi",
+  "text": "घर की पुताई करवानी है",
+  "intent": "painting"
+ },
+ {
+  "lang": "hi",
+  "text": "रसोई में बहुत चिकनाई है, सफाई चाहिए",
+  "intent": "kitchen-cleaning"
+ },
+ {
+  "lang": "hi",
+  "text": "मैं बुकिंग का समय बदलना चाहता हूँ",
+  "intent": "reschedule"
+ },
+ {
+  "lang": "hi",
+  "text": "आपके लोग भरोसे के हैं?",
+  "intent": "verified_pros"
+ },
+ {
+  "lang": "hi",
+  "text": "कैश में पैसे दे सकते हैं?",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "shower me paani bahut kam aata hai",
+  "intent": "plumber"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "bedroom ki light jal bujh rahi hai",
+  "intent": "electrician"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "AC bahut shor kar raha hai",
+  "intent": "ac"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "almari ka kabza toot gaya",
+  "intent": "carpenter"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "ghar ki putai karwani hai",
+  "intent": "painting"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "kitchen bahut chikna ho gaya hai safai chahiye",
+  "intent": "kitchen-cleaning"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "mera order kab aayega",
+  "intent": "track_professional"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "kitne baje tak aate ho",
+  "intent": "timings"
+ },
+ {
+  "lang": "hi-latin",
+  "text": "cash me de sakte hain kya",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "ur",
+  "text": "شاور میں پانی بہت کم آتا ہے",
+  "intent": "plumber"
+ },
+ {
+  "lang": "ur",
+  "text": "بیڈروم کی لائٹ جل بجھ رہی ہے",
+  "intent": "electrician"
+ },
+ {
+  "lang": "ur",
+  "text": "اے سی بہت شور کر رہا ہے",
+  "intent": "ac"
+ },
+ {
+  "lang": "ur",
+  "text": "الماری کا قبضہ ٹوٹ گیا",
+  "intent": "carpenter"
+ },
+ {
+  "lang": "ur",
+  "text": "گھر میں رنگ کروانا ہے",
+  "intent": "painting"
+ },
+ {
+  "lang": "ur",
+  "text": "کچن بہت چکنا ہے، صفائی چاہیے",
+  "intent": "kitchen-cleaning"
+ },
+ {
+  "lang": "ur",
+  "text": "بکنگ کا وقت بدل سکتے ہیں؟",
+  "intent": "reschedule"
+ },
+ {
+  "lang": "ur",
+  "text": "کیش میں پیسے دے سکتے ہیں؟",
+  "intent": "payment_methods"
+ },
+ {
+  "lang": "ur",
+  "text": "شکریہ بھائی",
+  "intent": "thanks"
+ }
+]
